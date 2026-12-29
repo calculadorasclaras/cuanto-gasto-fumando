@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://calculadorasclaras.github.io/cuanto-gasto-fumando/sitemap.xml
